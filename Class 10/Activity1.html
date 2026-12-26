@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Animal Fact File</title>
+    <style>
+        /* Page background - sets the colour and font for the whole page */
+        body {
+            background-color: darkgreen;
+            font-family: Arial, sans-serif;
+        }
+        /* Box Model - width sets the content area padding pushes the text away from the edges border drwas a visible frame around the fact file margin pushes the fact file away from the screen edge */
+        .fact-file {
+            background-color: lightyellow;
+            color: darkslategray;
+            width: 260px;
+            padding: 25px;
+            border: 6px dotted rgb(82, 95, 241);
+            margin: 30px;
+        }
+        /* Animal name - forestgreen so it stands out */
+        .animal-name {
+            color: forestgreen;
+            font-size: italic;
+        }
+        /* Detail rows - Dark text on the light background */
+        .detail {
+            color: darkslategray;
+        }
+        /* Cool Fact - orange and metallic to make it feel special */
+        .cool-fact {
+            color: darkorange;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <div class="fact-file">
+        <h2 class="animal-name">Snow Leopard</h2>
+        <p class="detail">Type: Big cat</p>
+        <p class="detail">Live in: Mountain ranges of central Asia</p>
+        <p class="detail">Diet: Deer, goats and wild sheeps</p>
+        <p class="cool-fact">Cool Fact: Can leap upto 15 metres in one jump!</p>
+    </div>
+</body>
+</html>

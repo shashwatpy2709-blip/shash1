@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Anime Card</title>
+    <style>
+      /* Universal selector - applies to everything on the page */
+      * {
+        font-size: 16px;
+      }
+      /* Element selectors */
+      body {
+        background-color: lightyellow;
+      }
+      h1 {
+        color: darkblue;
+      }
+      h2 {
+        color: purple;
+      }
+      p {
+        color: dimgray;
+      }
+      /* Class Selector */
+      .anime-detail {
+        color: darkgreen;
+        font-weight: bold;
+      }
+      /* ID Selector */
+      #anime-card {
+        background-color: lightcyan;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>My Anime Character Card</h1>
+    <!-- Inline CSS -->
+    <p style="color: crimson">Meet my favourite Anime charcter!</p>
+    <div id="anime-card">
+      <p class="anime-detail">Character Name: Johan</p>
+      <p class="anime-detail">Best Friend: Christoph Sievernich</p>
+      <p class="anime-detail">Favourite Food: Pea Soup</p>
+      <p class="anime-detail">
+        Special Power: Extreme psychological manipulation backed by
+        charishma,intellect, and long term planning.
+      </p>
+    </div>
+    <h2>Why I like this character</h2>
+    <p>
+      Johan constantly stands by the people he cares about, showing deep
+      devotion and willingness to protect his friends or family even when the
+      situation becomes dangerous or difficult.
+    </p>
+    <p>
+      No matter how many obstacles or setbacks he faces, he refuses to give up,
+      demonstrating remarkable grit, and determination to see things through.
+    </p>
+    <p>
+      He tries to do what is right rather than wht is easy to do, often making
+      personal sacrificesfor the greater good or sticking to his principles when
+      tested.
+    </p>
+  </body>
+</html>
